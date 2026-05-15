@@ -36,7 +36,7 @@ The application follows a microservices pattern:
 
 For a comprehensive, step-by-step guide on how to set up the EC2 environment, install dependencies, and deploy the stack, please refer to our detailed documentation:
 
-### 👉 [**View Detailed Setup Guide (process.md)**](./Stepsto%20follow/process.md)
+### 👉 [**View Detailed Setup Guide (process.md)**](./Setup%20to%20follow/process.md)
 
 ---
 
